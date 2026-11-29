@@ -295,32 +295,6 @@ main {
   line-height: 1.6;
 }
 
-.instagram {
-  margin-top: var(--abstand-l);
-  padding-top: var(--abstand-m);
-  border-top: 1px solid var(--farbe-linie);
-}
-
-.instagram__link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--abstand-s);
-  color: var(--farbe-akzent);
-  text-decoration: none;
-  font-size: 0.95rem;
-  line-height: 1.4;
-}
-
-.instagram__link:hover span {
-  text-decoration: underline;
-}
-
-.instagram__symbol {
-  flex: none;
-  width: 1.4rem;
-  height: 1.4rem;
-}
-
 /* === Über-mich-Abschnitt === */
 .ueber-uns {
   margin-bottom: var(--abstand-xl);
@@ -339,6 +313,69 @@ main {
 
 .ueber-uns__text + .ueber-uns__text {
   margin-top: var(--abstand-m);
+}
+
+/* === Instagram === */
+.instagram {
+  margin-bottom: var(--abstand-xl);
+}
+
+.instagram__box {
+  max-width: 60ch;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--abstand-l);
+  background-color: var(--farbe-panel);
+  border-radius: var(--radius);
+  padding: var(--abstand-l);
+}
+
+.instagram__symbol {
+  flex: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  color: var(--farbe-akzent);
+}
+
+.instagram__box .abschnitt-titel {
+  margin-bottom: var(--abstand-s);
+  text-align: left;
+}
+
+.instagram__text {
+  color: var(--farbe-text);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: var(--abstand-m);
+}
+
+.instagram__link {
+  display: inline-block;
+  background-color: var(--farbe-akzent);
+  color: #fff;
+  text-decoration: none;
+  padding: var(--abstand-s) var(--abstand-l);
+  border-radius: var(--radius);
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.instagram__link:hover {
+  background-color: var(--farbe-akzent-hell);
+}
+
+@media (max-width: 600px) {
+  .instagram__box {
+    flex-direction: column;
+    gap: var(--abstand-m);
+    padding: var(--abstand-l) var(--abstand-m);
+  }
+
+  .instagram__symbol {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
 }
 
 /* === Lightbox === */
