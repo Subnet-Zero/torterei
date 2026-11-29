@@ -171,21 +171,14 @@ main {
 }
 
 .torten-galerie__raster {
-  column-count: 3;
-  column-gap: var(--abstand-l);
-}
-
-@media (max-width: 900px) {
-  .torten-galerie__raster {
-    column-count: 2;
-  }
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--abstand-l);
+  align-items: start;
 }
 
 /* === Torten-Karte === */
 .torte-card {
-  break-inside: avoid;
-  width: 100%;
-  margin-bottom: var(--abstand-l);
   background-color: var(--farbe-karte);
   border: 1px solid var(--farbe-linie);
   border-radius: var(--radius);
@@ -195,6 +188,8 @@ main {
 
 .torte-card__bild {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
   background-color: var(--farbe-linie);
   transition: transform 0.4s ease;
 }
@@ -239,6 +234,7 @@ main {
 /* === Torten-Karte: Bild anklickbar === */
 .torte-card__bild-link {
   display: block;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
 }
 
@@ -541,7 +537,11 @@ main {
   }
 
   .torten-galerie__raster {
-    column-count: 1;
+    grid-template-columns: 1fr;
+  }
+
+  .torte-card__bild-link {
+    aspect-ratio: auto;
   }
 
   .site-nav__link {
