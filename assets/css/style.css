@@ -151,7 +151,6 @@ main {
   text-align: center;
 }
 
-.kontakt__box .abschnitt-titel,
 .ueber-uns__box .abschnitt-titel {
   margin-bottom: var(--abstand-m);
   text-align: left;
@@ -255,19 +254,32 @@ main {
 
 .kontakt__box {
   background-color: var(--farbe-panel);
-  border: 1px solid var(--farbe-linie);
-  border-left: 4px solid var(--farbe-akzent);
   border-radius: var(--radius);
   padding: var(--abstand-l);
-  max-width: 640px;
+  max-width: 60ch;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.kontakt__symbol {
+  width: 3rem;
+  height: 3rem;
+  color: var(--farbe-akzent);
+  margin-bottom: var(--abstand-m);
+}
+
+.kontakt__box .abschnitt-titel {
+  margin-bottom: var(--abstand-s);
 }
 
 .kontakt__text {
   color: var(--farbe-text);
   font-size: 1.05rem;
   line-height: 1.7;
-  margin-bottom: var(--abstand-m);
+  margin-bottom: var(--abstand-l);
 }
 
 .kontakt__link {
