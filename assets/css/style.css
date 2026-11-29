@@ -153,7 +153,6 @@ main {
 
 .ueber-uns__box .abschnitt-titel {
   margin-bottom: var(--abstand-m);
-  text-align: left;
 }
 
 /* === Torten-Galerie === */
@@ -315,6 +314,16 @@ main {
 .ueber-uns__box {
   max-width: 60ch;
   margin: 0 auto;
+  padding: 0 var(--abstand-l);
+  text-align: center;
+}
+
+.ueber-uns__herz {
+  display: block;
+  width: 3rem;
+  height: 2.7rem;
+  margin: 0 auto var(--abstand-m);
+  color: var(--farbe-akzent);
 }
 
 .ueber-uns__text {
