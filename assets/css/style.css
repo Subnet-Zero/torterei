@@ -35,61 +35,6 @@
   }
 }
 
-[data-theme="dark"] {
-  --farbe-hintergrund: #191410;
-  --farbe-text: #efe3d4;
-  --farbe-text-hell: #b3a08d;
-  --farbe-akzent: #d38a70;
-  --farbe-akzent-hell: #e0a184;
-  --farbe-linie: #35291f;
-  --farbe-karte: #241c15;
-  --farbe-panel: #241c15;
-  --schatten: 0 1px 4px rgba(0, 0, 0, 0.4);
-}
-
-[data-theme="light"] {
-  --farbe-hintergrund: #f5ecdf;
-  --farbe-text: #3a2f28;
-  --farbe-text-hell: #7c6a5b;
-  --farbe-akzent: #b0644e;
-  --farbe-akzent-hell: #c37e63;
-  --farbe-linie: #e6d8c5;
-  --farbe-karte: #fffaf2;
-  --farbe-panel: #efe4d2;
-  --schatten: 0 1px 4px rgba(58, 47, 40, 0.07);
-}
-
-/* === Theme-Schalter === */
-.theme-switch {
-  display: flex;
-  gap: 2px;
-  align-items: center;
-  background-color: var(--farbe-linie);
-  border-radius: 999px;
-  padding: 2px;
-}
-
-.theme-switch__btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 0.75rem;
-  padding: 3px 10px;
-  border-radius: 999px;
-  color: var(--farbe-text-hell);
-  line-height: 1.6;
-}
-
-.theme-switch__btn:hover {
-  color: var(--farbe-akzent);
-}
-
-.theme-switch__btn--aktiv {
-  background-color: var(--farbe-karte);
-  color: var(--farbe-akzent);
-  font-weight: bold;
-}
-
 /* === Reset === */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -128,15 +73,6 @@ img {
 }
 
 /* === Header-Controls (Theme-Schalter) === */
-.header-controls {
-  position: absolute;
-  top: var(--abstand-m);
-  right: var(--abstand-l);
-  display: flex;
-  align-items: center;
-  gap: var(--abstand-m);
-}
-
 /* === Kopfbereich === */
 .site-header {
   position: relative;
@@ -359,6 +295,32 @@ main {
   line-height: 1.6;
 }
 
+.instagram {
+  margin-top: var(--abstand-l);
+  padding-top: var(--abstand-m);
+  border-top: 1px solid var(--farbe-linie);
+}
+
+.instagram__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--abstand-s);
+  color: var(--farbe-akzent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.instagram__link:hover span {
+  text-decoration: underline;
+}
+
+.instagram__symbol {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
 /* === Über-mich-Abschnitt === */
 .ueber-uns {
   margin-bottom: var(--abstand-xl);
@@ -527,14 +489,6 @@ main {
 @media (max-width: 600px) {
   .seite-inhalt {
     padding: 0 var(--abstand-m);
-  }
-
-  .header-controls {
-    position: static;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: var(--abstand-s);
-    margin-top: var(--abstand-m);
   }
 
   .site-header {

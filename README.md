@@ -164,3 +164,4 @@ Formate wie Druck.
 | 2026-11-21 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
 | 2026-11-24 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
 | 2026-11-29 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
+| 2026-11-29 | Hell/Dunkel-Schalter entfernt, die Seite folgt immer der Systemeinstellung (`theme.js` löscht eine früher gespeicherte Wahl und behält nur die Escape-Taste der Lightbox); Hinweis auf Instagram im Kontaktbereich und in der Fußzeile aller drei Seiten, Satz dazu in der Datenschutzerklärung |
