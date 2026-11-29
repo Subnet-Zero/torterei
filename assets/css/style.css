@@ -324,30 +324,30 @@ main {
   max-width: 60ch;
   margin: 0 auto;
   display: flex;
-  align-items: flex-start;
-  gap: var(--abstand-l);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   background-color: var(--farbe-panel);
   border-radius: var(--radius);
   padding: var(--abstand-l);
 }
 
 .instagram__symbol {
-  flex: none;
-  width: 3.5rem;
-  height: 3.5rem;
+  width: 3rem;
+  height: 3rem;
   color: var(--farbe-akzent);
+  margin-bottom: var(--abstand-m);
 }
 
 .instagram__box .abschnitt-titel {
   margin-bottom: var(--abstand-s);
-  text-align: left;
 }
 
 .instagram__text {
   color: var(--farbe-text);
   font-size: 1.05rem;
   line-height: 1.7;
-  margin-bottom: var(--abstand-m);
+  margin-bottom: var(--abstand-l);
 }
 
 .instagram__link {
@@ -363,19 +363,6 @@ main {
 
 .instagram__link:hover {
   background-color: var(--farbe-akzent-hell);
-}
-
-@media (max-width: 600px) {
-  .instagram__box {
-    flex-direction: column;
-    gap: var(--abstand-m);
-    padding: var(--abstand-l) var(--abstand-m);
-  }
-
-  .instagram__symbol {
-    width: 2.75rem;
-    height: 2.75rem;
-  }
 }
 
 /* === Lightbox === */
