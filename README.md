@@ -163,3 +163,4 @@ Formate wie Druck.
 | 2026-11-21 | Tortenbestand aus der Kundendatenbank deployt (26 Torten) |
 | 2026-11-21 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
 | 2026-11-24 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
+| 2026-11-29 | Tortenbestand aus der Kundendatenbank deployt (27 Torten) |
