@@ -35,61 +35,6 @@
   }
 }
 
-[data-theme="dark"] {
-  --farbe-hintergrund: #191410;
-  --farbe-text: #efe3d4;
-  --farbe-text-hell: #b3a08d;
-  --farbe-akzent: #d38a70;
-  --farbe-akzent-hell: #e0a184;
-  --farbe-linie: #35291f;
-  --farbe-karte: #241c15;
-  --farbe-panel: #241c15;
-  --schatten: 0 1px 4px rgba(0, 0, 0, 0.4);
-}
-
-[data-theme="light"] {
-  --farbe-hintergrund: #f5ecdf;
-  --farbe-text: #3a2f28;
-  --farbe-text-hell: #7c6a5b;
-  --farbe-akzent: #b0644e;
-  --farbe-akzent-hell: #c37e63;
-  --farbe-linie: #e6d8c5;
-  --farbe-karte: #fffaf2;
-  --farbe-panel: #efe4d2;
-  --schatten: 0 1px 4px rgba(58, 47, 40, 0.07);
-}
-
-/* === Theme-Schalter === */
-.theme-switch {
-  display: flex;
-  gap: 2px;
-  align-items: center;
-  background-color: var(--farbe-linie);
-  border-radius: 999px;
-  padding: 2px;
-}
-
-.theme-switch__btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 0.75rem;
-  padding: 3px 10px;
-  border-radius: 999px;
-  color: var(--farbe-text-hell);
-  line-height: 1.6;
-}
-
-.theme-switch__btn:hover {
-  color: var(--farbe-akzent);
-}
-
-.theme-switch__btn--aktiv {
-  background-color: var(--farbe-karte);
-  color: var(--farbe-akzent);
-  font-weight: bold;
-}
-
 /* === Reset === */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -128,15 +73,6 @@ img {
 }
 
 /* === Header-Controls (Theme-Schalter) === */
-.header-controls {
-  position: absolute;
-  top: var(--abstand-m);
-  right: var(--abstand-l);
-  display: flex;
-  align-items: center;
-  gap: var(--abstand-m);
-}
-
 /* === Kopfbereich === */
 .site-header {
   position: relative;
@@ -215,10 +151,8 @@ main {
   text-align: center;
 }
 
-.kontakt__box .abschnitt-titel,
 .ueber-uns__box .abschnitt-titel {
   margin-bottom: var(--abstand-m);
-  text-align: left;
 }
 
 /* === Torten-Galerie === */
@@ -319,19 +253,32 @@ main {
 
 .kontakt__box {
   background-color: var(--farbe-panel);
-  border: 1px solid var(--farbe-linie);
-  border-left: 4px solid var(--farbe-akzent);
   border-radius: var(--radius);
   padding: var(--abstand-l);
-  max-width: 640px;
+  max-width: 60ch;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.kontakt__symbol {
+  width: 3rem;
+  height: 3rem;
+  color: var(--farbe-akzent);
+  margin-bottom: var(--abstand-m);
+}
+
+.kontakt__box .abschnitt-titel {
+  margin-bottom: var(--abstand-s);
 }
 
 .kontakt__text {
   color: var(--farbe-text);
   font-size: 1.05rem;
   line-height: 1.7;
-  margin-bottom: var(--abstand-m);
+  margin-bottom: var(--abstand-l);
 }
 
 .kontakt__link {
@@ -367,6 +314,16 @@ main {
 .ueber-uns__box {
   max-width: 60ch;
   margin: 0 auto;
+  padding: 0 var(--abstand-l);
+  text-align: center;
+}
+
+.ueber-uns__herz {
+  display: block;
+  width: 3rem;
+  height: 2.7rem;
+  margin: 0 auto var(--abstand-m);
+  color: var(--farbe-akzent);
 }
 
 .ueber-uns__text {
@@ -377,6 +334,56 @@ main {
 
 .ueber-uns__text + .ueber-uns__text {
   margin-top: var(--abstand-m);
+}
+
+/* === Instagram === */
+.instagram {
+  margin-bottom: var(--abstand-xl);
+}
+
+.instagram__box {
+  max-width: 60ch;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--farbe-panel);
+  border-radius: var(--radius);
+  padding: var(--abstand-l);
+}
+
+.instagram__symbol {
+  width: 3rem;
+  height: 3rem;
+  color: var(--farbe-akzent);
+  margin-bottom: var(--abstand-m);
+}
+
+.instagram__box .abschnitt-titel {
+  margin-bottom: var(--abstand-s);
+}
+
+.instagram__text {
+  color: var(--farbe-text);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: var(--abstand-l);
+}
+
+.instagram__link {
+  display: inline-block;
+  background-color: var(--farbe-akzent);
+  color: #fff;
+  text-decoration: none;
+  padding: var(--abstand-s) var(--abstand-l);
+  border-radius: var(--radius);
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.instagram__link:hover {
+  background-color: var(--farbe-akzent-hell);
 }
 
 /* === Lightbox === */
@@ -527,14 +534,6 @@ main {
 @media (max-width: 600px) {
   .seite-inhalt {
     padding: 0 var(--abstand-m);
-  }
-
-  .header-controls {
-    position: static;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: var(--abstand-s);
-    margin-top: var(--abstand-m);
   }
 
   .site-header {
